@@ -1,0 +1,6 @@
+{
+  "name": "Insta Share",
+  "description": "An Instagram clone where users can browse, search and interact with posts, view user stories, and explore profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
